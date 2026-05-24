@@ -1,0 +1,18 @@
+pkg install python -y
+pkg install python-pip -y
+pkg install clang -y
+pip install requests
+pip install psutil
+pip install PyJWT
+pip install protobuf
+pip install urllib3
+pip install pytz
+pip install aiohttp
+pip install cfonts
+pip install protobuf-decoder
+pip install google
+pip install pycryptodome
+pip install httpx
+pip install google-play-scraper
+pip install colorama
+pip install requests
